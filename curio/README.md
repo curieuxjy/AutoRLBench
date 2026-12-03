@@ -13,7 +13,7 @@
 |---|---|
 | 클론 | `--filter=blob:limit=1m` 부분 클론에 sparse-checkout을 더했다. 로컬 작업트리에서는 `page/agent-trace/`(1,067개, 1.55GB)와 1MB 초과 파일 274개(`tasks/` 273개, `page/` 1개)를 뺐다. fork라 원격 레포 용량은 그대로다 |
 | 실행 | 없음. 학습, rerun, docker를 쓰지 않았다(이 머신에는 docker가 없다). stdlib 스크립트로 메타 집계와 앵커 검사만 했다 |
-| 산출 | [CODE-NOTES.md](CODE-NOTES.md): 구조와 흐름, 파일:라인 앵커 187개 · [CONTRIBUTOR-ASSESSMENT.md](CONTRIBUTOR-ASSESSMENT.md): 기여 요건, 컴퓨트, 범위 판정 · [notes/task_inventory.tsv](notes/task_inventory.tsv): 51개 task의 GPU, 모델, timeout · [notes/tools/verify_anchors.py](notes/tools/verify_anchors.py): 앵커 검사기 |
+| 산출 | [CODE-NOTES.md](CODE-NOTES.md): 구조와 흐름, 파일:라인 앵커 187개 · [CONTRIBUTOR-ASSESSMENT.md](CONTRIBUTOR-ASSESSMENT.md): 기여 요건, 컴퓨트, 범위 판정 · [notes/task_inventory.tsv](notes/task_inventory.tsv): 51개 task의 GPU, 모델, timeout · [notes/tools/verify_anchors.py](notes/tools/verify_anchors.py): 앵커 검사기 · [CODE-GUIDE.html](CODE-GUIDE.html): 주장 vs 코드 매핑 덱 34장(자체포함 HTML, 로컬에서 브라우저로 열기. 원본 스펙 `code-guide.spec.json`, 생성기 `code-guide.gen.py`) |
 | 원본 수정 | 없음 |
 
 ## 걸린 지점 (다음 사람 주의)
