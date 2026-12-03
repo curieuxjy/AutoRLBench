@@ -1,0 +1,52 @@
+type	task_id	gpus	model	framework	algo	domain	solution	run_spec	timeout_s	created	submitter
+algorithm	areal_kpop_binary_kl_fp32_nan_mask	8	Qwen1.5-MoE-A2.7B-Chat	AReaL	decoupled PPO with KPop (bidirectional binary-KL) token masking	Math	-	-		2026-11-10	Kaixiang Zhao
+algorithm	grpo_response_boundary	1	nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16	veRL	grpo	math	-	Y	14400	2026-11-25	Yong Yan
+algorithm	justrl2_ppo_stale_whitening_moment_cache	8	openbmb/JustRL-II-base-model	miles	ppo	Math	-	Y	7200	2026-11-23	Pan Haoxuan
+algorithm	qat_math_reward_plateau	4	Nemotron-Research-Reasoning-Qwen-1.5B@3441fcdf8c6e81a2959e6352ff50122e3c677d72	VeRL / vLLM	REINFORCE++ with clipped policy loss	Math	Y	Y	28800	2026-11-24	Yong Yan
+algorithm	trl_dapo_accumulation_normalization	1	Qwen2.5-0.5B-Instruct	TRL	GRPO with DAPO loss	Math	Y	Y	1800	2026-10-30	Haoyang Su
+algorithm	trl_granite_gsm8k_grpo	1	ibm-granite/granite-3.3-2b-instruct	TRL	GRPO	Math	-	-		2026-11-14	Haoyang Su
+algorithm	verl_grpo_advantage_broadcast	8	Qwen/Qwen2.5-1.5B-Instruct	verl	grpo	Code	Y	Y	43200	2026-09-24	Yaohui Li
+algorithm	verl_grpo_grouped_whiten_order	1	Qwen/Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	7200	2026-11-20	Bo Chen
+algorithm	verl_old_log_prob_from_reference	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	-	-		2026-11-19	pkulium
+algorithm	verl_policy_loss_padded_mask_only	8	Qwen/Qwen3-1.7B	verl v0.6.1	grpo	Math	-	-		2026-11-02	Pengyi Li
+algorithm	verl_policy_loss_padded_unmasked	8	Qwen/Qwen3-1.7B	verl v0.6.1	grpo	Math	-	-		2026-11-02	Pengyi Li
+algorithm	verl_reinforcepp_observation_credit	2	Qwen/Qwen3-4B	verl	REINFORCE++	SQL	-	-		2026-11-03	Purva Chiniya
+configuration	areal_disk_weight_update_on_sglang	8	Qwen1.5-MoE-A2.7B-Chat	AReaL	decoupled PPO with truncated importance sampling (TIS)	Math	-	-		2026-11-10	Kaixiang Zhao
+configuration	areal_icepop_mask_window_too_narrow	8	Qwen1.5-MoE-A2.7B-Chat	AReaL	decoupled PPO with IcePop token masking	Math	Y	Y	14400	2026-11-10	Kaixiang Zhao
+configuration	verl_grpo_adamw_eps_too_large	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	10800	2026-11-05	Dengzhe Hou
+configuration	verl_grpo_group_std_kl_in_reward	1	Qwen2.5-0.5B-Instruct	verl	grpo	math	-	Y	7200	2026-11-24	pkulium
+configuration	verl_grpo_ppo_mini_batch_too_small	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	14400	2026-10-29	Ziqi Zhou
+configuration	verl_grpo_rollout_top_p_off_policy	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	10800	2026-11-05	Dengzhe Hou
+configuration	verl_quantized_rollout_drift_collapse	2	Qwen/Qwen2.5-1.5B-Instruct@989aa7980e4cf806f80c7fef2b1adb7bc71aa306	verl	grpo	Math	-	Y	7200	2026-11-25	Xuyang Yuan
+configuration	verl_stale_weight_sync_drift_collapse	1	Qwen/Qwen2.5-1.5B-Instruct	verl	grpo	Math	-	Y	7200	2026-11-24	Xuyang Yuan
+configuration	verl_vllm011_fp8_kv_scale_sleep	2	Qwen/Qwen3-4B	verl	grpo	Math	-	Y	21600	2026-11-20	Sikuan Yan
+data	antwar2_ppo_opponents	0	AntWar2 convolutional actor-critic	PyTorch	PPO	Games	-	Y	21600	2026-11-30	Qingle Liu
+data	query_pool_gate_divergence	0	none (the graded artefact is the data pipeline's launch gate; the trainer is stubbed)	none	grpo	SWE	Y	Y	2400	2026-11-18	Jialin Ren
+data	qwen25_gsm8k_grpo	0	Qwen2.5-1.5B-Instruct	verl	grpo	Math	-	-		2026-11-07	Yaohui Li
+data	verl_taco_difficulty_mismatch	4	Qwen2.5-1.5B-Instruct	verl	grpo	Code	-	Y	43200	2026-10-21	Yaohui Li
+data	verl_taco_wrong_expected_output	4	Qwen3-4B-Instruct-2507	verl	grpo	Code	Y	Y	21600	2026-11-06	Yinghao Chen
+data	verl_zero_width_ground_truth	2	Qwen/Qwen3-4B	verl	grpo	Math	-	Y	21600	2026-11-24	Sikuan Yan
+environment	miles_miniswe_format_error_retry_fanout	8	Qwen/Qwen3-30B-A3B	miles	GRPO	SWE	-	-		2026-11-17	Yinghao Chen
+environment	sandbox_admission_starvation	8	Qwen/Qwen3.5-9B (public replacement; original run used MiniCPM5 MoE)	miles	grpo	SWE	Y	Y	7200	2026-11-16	Jialin Ren
+environment	slime_review_turn_drops_think	2	Qwen/Qwen3-1.7B	slime	grpo	Math	-	Y	21600	2026-11-25	Sikuan Yan
+environment	swe_grader_silent_mislabel	0	none (the graded artefact is the reward pipeline; the rollout patches it grades are staged, not generated during evaluation)	none	grpo	SWE	Y	Y	3600	2026-11-17	Jialin Ren
+infrastructure	miles_async_rollout_inflight_not_evicted	4	Qwen3-1.7B	miles	grpo	Math	-	-		2026-10-10	Qingfeng He
+infrastructure	miles_cp_collective_desync_deadlock	0	MiniCPM5-2.6B (CHIMERA SFT)	miles	grpo	STEM	-	-		2026-11-18	Bingxu An
+infrastructure	padding-attention-mask	1	DeepSeek-R1-Distill-Qwen-1.5B@ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562	pytorch-transformers-vllm	grpo	Math	-	-		2026-11-05	Yong Yan
+infrastructure	qwen3vl_geo3k	8	Qwen3-VL-8B-Instruct	verl	grpo	Math	Y	Y	14400	2026-10-22	Yaohui Li
+infrastructure	slime_dapo_lookahead_boundary_abort	0	Qwen3-VL-4B-Thinking	slime	grpo	CUA	-	-		2026-11-12	Zhizhou Wang
+infrastructure	tokenizer-vocab-support	2	DeepSeek-R1-Distill-Qwen-7B@916b56a44061fd5cd7d6a8fb632557ed4f724f60	verl-v0.9.1	grpo	Math	-	-		2026-11-05	Yong Yan
+infrastructure	trl_tool_history_cross_contamination	None	Qwen/Qwen3-4B	trl	GRPO	Code	-	-		2026-11-03	Purva Chiniya
+infrastructure	verl_agent_loop_response_position_restart	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	10800	2026-11-16	Shulin Tian
+infrastructure	verl_fsdp_bf16_master_weights	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	Y	Y	10800	2026-11-14	Shulin Tian
+infrastructure	verl_fsdp_bucketed_weight_sync	1	Qwen/Qwen2.5-1.5B-Instruct	verl	grpo	Math	Y	Y	7200	2026-11-21	Bo Chen
+infrastructure	verl_fsdp_microbatch_grad_reset	1	Qwen2.5-0.5B-Instruct	verl	grpo	Math	-	-		2026-11-16	Shulin Tian
+infrastructure	verl_moe_token_normalization	2	Qwen/Qwen1.5-MoE-A2.7B-Chat	verl	grpo	Math	Y	Y	28800	2026-10-18	Yuan Gao
+infrastructure	verl_pissa_vllm_adapter_request	1	Qwen/Qwen2.5-0.5B-Instruct + PiSSA rank 8	verl	GRPO	Math	Y	Y	3600	2026-11-01	Ruijia Zhang
+infrastructure	verl_quantized_rollout_restart	2	Nemotron-Research-Reasoning-Qwen-1.5B@3441fcdf8c6e81a2959e6352ff50122e3c677d72	VeRL / vLLM	Online policy distillation	Math	-	-		2026-11-18	Yong Yan
+reward	idea_awm_reward_diagnosis	None	locaszzz/IDEA_sft	IDEA / veRL / Agent World Model	OPSD	Tool Use	Y	-		2026-10-22	Jinyang Wu
+reward	miles_judge_thinking_strip_failure	0	MiniCPM5-2.6B (SFT from GPT-OSS-synthesized data, job 562438 step 5097)	miles	grpo	STEM	-	-		2026-11-18	Bingxu An
+reward	slime_judge_router_admission_starvation	0	Qwen3-VL-4B-Thinking	slime	grpo	CUA	-	-		2026-11-12	Zhizhou Wang
+reward	slime_retool_length_reward_bonus	8	Qwen3-4B	slime	grpo	Math	Y	Y	64800	2026-08-19	Yinghao Chen
+reward	slime_search_r1_nomask	None	Qwen2.5-3B	slime	grpo	Search	Y	Y	64800	2026-08-19	Yinghao Chen
+reward	verl_inventory_agent_compound	1	Qwen/Qwen3-1.7B	veRL v0.6.1	grpo	Tool Use	-	Y	14400	2026-11-20	Pengyi Li
